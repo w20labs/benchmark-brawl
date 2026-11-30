@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T06:38:01.357Z",
+ "generatedAt": "2026-11-30T06:50:20.916Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4019,11 +4019,11 @@
    "open": true,
    "eci": 150.84,
    "price": {
-    "input": 0.3,
-    "output": 1.2,
-    "blended": 0.525,
+    "input": 0.58,
+    "output": 1.44,
+    "blended": 0.795,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4"
+    "modelsDevId": "thinkingmachines/Inkling-Small"
    },
    "scores": {
     "frontiermath-t4": {
@@ -13805,6 +13805,139 @@
       "mystery": {
        "v": 90,
        "se": 3.02,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 63,
+   "day": "2026-12-14",
+   "a": "deepseekv41flash1017",
+   "b": "gpt56terra",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "deepseekv41flash1017",
+     "name": "DeepSeek V4.1 Flash 1017",
+     "org": "DeepSeek",
+     "released": "2026-10-17",
+     "open": true,
+     "eci": 159.39,
+     "price": {
+      "input": 0.15,
+      "output": 0.6,
+      "blended": 0.2625,
+      "provider": "deepseek",
+      "modelsDevId": "deepseek-flash"
+     },
+     "scores": {
+      "weirdml": {
+       "v": 9.1,
+       "se": 0.61,
+       "setting": "high"
+      },
+      "frontiermath-t4": {
+       "v": 46.3,
+       "se": 7.88,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 71.2,
+       "se": 2.69,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 99.4,
+       "se": 0.39,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FchayEvHvpt2Wcif7pg64hF.eval"
+      },
+      "gpqa": {
+       "v": 93.2,
+       "se": 1.57,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZK85PJtsCSeQJgV8dA4R4G.eval"
+      },
+      "simpleqa": {
+       "v": 42.5,
+       "se": 1.56,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEi4XWaCH5drYUnDRo2MYCW.eval"
+      },
+      "mystery": {
+       "v": 49,
+       "se": 5.02,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "gpt56terra",
+     "name": "GPT-5.6 Terra",
+     "org": "OpenAI",
+     "released": "2026-07-09",
+     "open": false,
+     "eci": 160.74,
+     "price": {
+      "input": 2,
+      "output": 12,
+      "blended": 4.5,
+      "provider": "openai",
+      "modelsDevId": "gpt-5.6-terra"
+     },
+     "scores": {
+      "deepswe": {
+       "v": 69.6,
+       "se": 1.3,
+       "setting": "max"
+      },
+      "mirrorcode": {
+       "v": 41.1,
+       "se": 12.37,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVubr2UGkJt5WdCCxePP6bL.eval"
+      },
+      "frontiermath-t4": {
+       "v": 70.7,
+       "se": 7.19,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZUygpkXqg3NjchXXfedAWV.eval"
+      },
+      "frontiermath": {
+       "v": 86,
+       "se": 2.06,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJ6evjTMgHkrun8txnEvzdN.eval"
+      },
+      "aime": {
+       "v": 99.7,
+       "se": 0.28,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjUmmCNezoW7jWiK72SVCaP.eval"
+      },
+      "gpqa": {
+       "v": 93.3,
+       "se": 1.54,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4bLcFNu5zF6YuZf3qVKoHE.eval"
+      },
+      "simpleqa": {
+       "v": 43.2,
+       "se": 1.57,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 35,
+       "se": 4.79,
        "setting": "max"
       }
      }
