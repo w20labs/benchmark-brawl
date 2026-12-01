@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T06:50:20.916Z",
+ "generatedAt": "2026-12-01T06:51:23.744Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -1245,6 +1245,68 @@
    }
   },
   {
+   "id": "gpt62sol",
+   "name": "GPT-6.2 Sol",
+   "org": "OpenAI",
+   "released": "2026-11-17",
+   "open": false,
+   "eci": 162.63,
+   "price": {
+    "input": 2,
+    "output": 10,
+    "blended": 4,
+    "provider": "openai",
+    "modelsDevId": "gpt-6.2-sol"
+   },
+   "scores": {
+    "mirrorcode": {
+     "v": 70,
+     "se": 11.06,
+     "setting": "max",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAysxiyQVs8SxyfUpr6ASfJ.eval"
+    },
+    "frontiermath-t4": {
+     "v": 95.1,
+     "se": 3.41,
+     "setting": "max"
+    },
+    "frontiermath": {
+     "v": 92.6,
+     "se": 1.55,
+     "setting": "max"
+    },
+    "aime": {
+     "v": 100,
+     "se": 0,
+     "setting": "max",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZA6kkyfAkRdACfwiGPgab8.eval"
+    },
+    "gpqa": {
+     "v": 96.2,
+     "se": 1.33,
+     "setting": "max",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD2iF9SqjZaKyP3dyi7vHDq.eval"
+    },
+    "simpleqa": {
+     "v": 70.8,
+     "se": 1.44,
+     "setting": "max",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF59Jq8ubsUwmvwK7q7xUfq.eval"
+    },
+    "mystery": {
+     "v": 93,
+     "se": 2.56,
+     "setting": "max"
+    },
+    "chess": {
+     "v": 78,
+     "se": 4.16,
+     "setting": "max",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDeAusSXgZktLhMLY6BisnQ.eval"
+    }
+   }
+  },
+  {
    "id": "musewonder",
    "name": "Muse Wonder",
    "org": "Meta AI",
@@ -1885,6 +1947,16 @@
      "se": 10.64,
      "setting": "max",
      "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fd2xo2DpHpiLLCze3CZUqjA.eval"
+    },
+    "frontiermath-t4": {
+     "v": 43.9,
+     "se": 7.85,
+     "setting": "max"
+    },
+    "frontiermath": {
+     "v": 72.6,
+     "se": 2.65,
+     "setting": "max"
     },
     "aime": {
      "v": 98.9,
@@ -3634,7 +3706,7 @@
     "output": 0.5,
     "blended": 0.2375,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144"
+    "modelsDevId": "thinkingmachines/Inkling-2-Mini"
    },
    "scores": {
     "aime": {
@@ -4023,7 +4095,7 @@
     "output": 1.44,
     "blended": 0.795,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small"
+    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144"
    },
    "scores": {
     "frontiermath-t4": {
@@ -13943,6 +14015,109 @@
      }
     }
    ]
+  },
+  {
+   "no": 64,
+   "day": "2026-12-15",
+   "a": "inkling2mini",
+   "b": "claudefable52",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": true,
+   "fighters": [
+    {
+     "id": "inkling2mini",
+     "name": "Inkling 2 Mini",
+     "org": "Thinking Machines",
+     "released": "2026-11-20",
+     "open": true,
+     "eci": 153,
+     "price": {
+      "input": 0.15,
+      "output": 0.5,
+      "blended": 0.2375,
+      "provider": "thinkingmachines",
+      "modelsDevId": "thinkingmachines/Inkling-2-Mini"
+     },
+     "scores": {
+      "aime": {
+       "v": 92.5,
+       "se": 3.36,
+       "setting": "xhigh",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhhJkmDbRiebqzHeRLuardV.eval"
+      },
+      "gpqa": {
+       "v": 86.8,
+       "se": 2,
+       "setting": "xhigh",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBprTp4gfi2vmANoqed5g9C.eval"
+      },
+      "simpleqa": {
+       "v": 9,
+       "se": 0.91,
+       "setting": "xhigh",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiknVxrjw7i3eAx5FyBzmXU.eval"
+      }
+     }
+    },
+    {
+     "id": "claudefable52",
+     "name": "Claude Fable 5.2",
+     "org": "Anthropic",
+     "released": "2026-11-09",
+     "open": false,
+     "eci": 173.16,
+     "price": {
+      "input": 8,
+      "output": 40,
+      "blended": 16,
+      "provider": "anthropic",
+      "modelsDevId": "claude-fable-5-2"
+     },
+     "scores": {
+      "weirdml": {
+       "v": 43.1,
+       "se": 0.69,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 95.1,
+       "se": 1.28,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 99.7,
+       "se": 0.28,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 96,
+       "se": 1.31,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 94,
+       "se": 0.75,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 90,
+       "se": 3.02,
+       "setting": "max"
+      }
+     }
+    }
+   ]
   }
  ],
  "arrivals": {
@@ -14044,7 +14219,8 @@
    "gemini4neon": "2026-11-21",
    "qwen4max": "2026-11-24",
    "inkling2mini": "2026-11-27",
-   "museember": "2026-11-27"
+   "museember": "2026-11-27",
+   "gpt62sol": "2026-12-01"
   }
  },
  "titles": {
