@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T06:37:37.723Z",
+ "generatedAt": "2026-12-06T06:37:52.303Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4035,7 +4035,7 @@
     "output": 0.5,
     "blended": 0.2375,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144"
+    "modelsDevId": "thinkingmachines/Inkling-2-Mini"
    },
    "scores": {
     "frontiermath-t4": {
@@ -4144,7 +4144,7 @@
     "output": 1.44,
     "blended": 0.795,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small"
+    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144"
    },
    "scores": {
     "frontiermath-t4": {
@@ -14839,6 +14839,133 @@
        "v": 26,
        "se": 4.41,
        "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 69,
+   "day": "2026-12-20",
+   "a": "gpt62sol",
+   "b": "gemini4neon",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "gpt62sol",
+     "name": "GPT-6.2 Sol",
+     "org": "OpenAI",
+     "released": "2026-11-17",
+     "open": false,
+     "eci": 168.08,
+     "price": {
+      "input": 2,
+      "output": 10,
+      "blended": 4,
+      "provider": "openai",
+      "modelsDevId": "gpt-6.2-sol"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 70,
+       "se": 11.06,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAysxiyQVs8SxyfUpr6ASfJ.eval"
+      },
+      "frontiermath-t4": {
+       "v": 95.1,
+       "se": 3.41,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 92.6,
+       "se": 1.55,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZA6kkyfAkRdACfwiGPgab8.eval"
+      },
+      "gpqa": {
+       "v": 96.2,
+       "se": 1.33,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD2iF9SqjZaKyP3dyi7vHDq.eval"
+      },
+      "simpleqa": {
+       "v": 70.8,
+       "se": 1.44,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF59Jq8ubsUwmvwK7q7xUfq.eval"
+      },
+      "mystery": {
+       "v": 93,
+       "se": 2.56,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "gemini4neon",
+     "name": "Gemini 4 Neon",
+     "org": "Google DeepMind",
+     "released": "2026-11-18",
+     "open": false,
+     "eci": 171.58,
+     "price": {
+      "input": 3,
+      "output": 15,
+      "blended": 6,
+      "provider": "google",
+      "modelsDevId": "gemini-4-neon"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 61.1,
+       "se": 11.8,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 97.6,
+       "se": 2.44,
+       "setting": "xhigh"
+      },
+      "frontiermath": {
+       "v": 91.2,
+       "se": 1.68,
+       "setting": "xhigh"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "xhigh",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYsAqrfCM6uNnSuhZn6VWg5.eval"
+      },
+      "gpqa": {
+       "v": 96.3,
+       "se": 1.29,
+       "setting": "xhigh",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoRxFiWKdd7DmcfFkg999ph.eval"
+      },
+      "simpleqa": {
+       "v": 75.2,
+       "se": 1.37,
+       "setting": "xhigh",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoNv3qiZwkezTmFHngNKsne.eval"
+      },
+      "mystery": {
+       "v": 85,
+       "se": 3.59,
+       "setting": "xhigh"
       }
      }
     }
