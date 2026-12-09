@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T06:39:47.095Z",
+ "generatedAt": "2026-12-09T06:46:17.559Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -229,6 +229,11 @@
     "modelsDevId": "claude-fable-5-2"
    },
    "scores": {
+    "mirrorcode": {
+     "v": 98.9,
+     "se": 1.11,
+     "setting": "max"
+    },
     "weirdml": {
      "v": 43.1,
      "se": 0.69,
@@ -4035,7 +4040,7 @@
     "output": 0.5,
     "blended": 0.2375,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-2-Mini"
+    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144"
    },
    "scores": {
     "frontiermath-t4": {
@@ -4050,27 +4055,27 @@
     },
     "aime": {
      "v": 92.5,
-     "se": 3.36,
+     "se": 3.43,
      "setting": "xhigh",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhhJkmDbRiebqzHeRLuardV.eval"
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjJEXBRd5nY5xJ2VQnDHM2G.eval"
     },
     "gpqa": {
-     "v": 86.8,
-     "se": 2,
+     "v": 86.9,
+     "se": 1.97,
      "setting": "xhigh",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBprTp4gfi2vmANoqed5g9C.eval"
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbFSuJiUU6rwsG37vAHDJrj.eval"
     },
     "simpleqa": {
-     "v": 9,
-     "se": 0.91,
+     "v": 8.6,
+     "se": 0.89,
      "setting": "xhigh",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiknVxrjw7i3eAx5FyBzmXU.eval"
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBe4tQutqhefHtcCuqYBcbW.eval"
     },
     "chess": {
-     "v": 39,
-     "se": 4.9,
+     "v": 42,
+     "se": 4.96,
      "setting": "xhigh",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSCas4rmf3i7hksNRnbiPc7.eval"
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXqL6PEHmTqEm9XNGxdK5yK.eval"
     }
    }
   },
@@ -4596,9 +4601,9 @@
    "open": false,
    "eci": 147.9,
    "price": {
-    "input": 0.4,
-    "output": 1.6,
-    "blended": 0.7,
+    "input": 0.276,
+    "output": 1.101,
+    "blended": 0.48225,
     "provider": "alibaba",
     "modelsDevId": "qwen3.7-plus"
    },
@@ -5340,6 +5345,74 @@
      "se": 4.92,
      "setting": "high",
      "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDDxB37H4uXfuBeSeD3UJWJ.eval"
+    }
+   }
+  },
+  {
+   "id": "flint",
+   "name": "Flint",
+   "org": "Recursive",
+   "released": "2026-10-21",
+   "open": true,
+   "eci": null,
+   "price": null,
+   "scores": {
+    "aime": {
+     "v": 82.5,
+     "se": 4.79,
+     "setting": "default",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVyDkEkHB5m3W5MLSQEKS4f.eval"
+    },
+    "gpqa": {
+     "v": 74,
+     "se": 2.65,
+     "setting": "default",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3D3yEPVWsJ6NW6BChRHTbx.eval"
+    },
+    "simpleqa": {
+     "v": 6.9,
+     "se": 0.8,
+     "setting": "default",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLf3T589zGDPoh8PrabxDPh.eval"
+    },
+    "mystery": {
+     "v": 9,
+     "se": 2.88,
+     "setting": "default"
+    }
+   }
+  },
+  {
+   "id": "flintq41gguf",
+   "name": "Flint (Q4_1 GGUF)",
+   "org": "Recursive",
+   "released": "2026-10-21",
+   "open": true,
+   "eci": null,
+   "price": null,
+   "scores": {
+    "aime": {
+     "v": 83.1,
+     "se": 4.72,
+     "setting": "default",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9xhDvJoN3s98iXv8bzQaaY.eval"
+    },
+    "gpqa": {
+     "v": 70.9,
+     "se": 2.75,
+     "setting": "default",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3fW8YxrH2qQ3ffEE3usEtA.eval"
+    },
+    "simpleqa": {
+     "v": 7.3,
+     "se": 0.82,
+     "setting": "default",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FY2mhcfQXzu7qru4Zew496b.eval"
+    },
+    "mystery": {
+     "v": 13,
+     "se": 3.38,
+     "setting": "default"
     }
    }
   },
@@ -15233,6 +15306,138 @@
      }
     }
    ]
+  },
+  {
+   "no": 72,
+   "day": "2026-12-23",
+   "a": "gpt61sol",
+   "b": "claudefable51",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "gpt61sol",
+     "name": "GPT-6.1 Sol",
+     "org": "OpenAI",
+     "released": "2026-09-29",
+     "open": false,
+     "eci": 168.29,
+     "price": {
+      "input": 2,
+      "output": 10,
+      "blended": 4,
+      "provider": "openai",
+      "modelsDevId": "gpt-6.1-sol"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 61.1,
+       "se": 11.35,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjGPEpcBgJ4gakLdxgAqbR8.eval"
+      },
+      "weirdml": {
+       "v": 38.3,
+       "se": 1.07,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 93.7,
+       "se": 1.44,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDi7y6sES4PGQbXNkXYhdqM.eval"
+      },
+      "gpqa": {
+       "v": 95.4,
+       "se": 1.38,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLspviLnbeZ82WCngWp6rwR.eval"
+      },
+      "simpleqa": {
+       "v": 73.9,
+       "se": 1.39,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdfT5VD7cQug8XW6GQHyJUF.eval"
+      },
+      "mystery": {
+       "v": 80,
+       "se": 4.02,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "claudefable51",
+     "name": "Claude Fable 5.1",
+     "org": "Anthropic",
+     "released": "2026-09-01",
+     "open": false,
+     "eci": 166.71,
+     "price": {
+      "input": 10,
+      "output": 50,
+      "blended": 20,
+      "provider": "anthropic",
+      "modelsDevId": "claude-fable-5-1"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 93.3,
+       "se": 3.92,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fj3QzF2QVnNghvyFneqEuiu.eval"
+      },
+      "weirdml": {
+       "v": 26,
+       "se": 0.7,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 87.8,
+       "se": 5.17,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 90.2,
+       "se": 1.77,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmRAASXsUuoJmc2oR5G89zR.eval"
+      },
+      "simpleqa": {
+       "v": 70.8,
+       "se": 1.44,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FExyL3GN8s34tizrXV3VmS3.eval"
+      },
+      "mystery": {
+       "v": 58,
+       "se": 4.96,
+       "setting": "max"
+      }
+     }
+    }
+   ]
   }
  ],
  "arrivals": {
@@ -15339,7 +15544,9 @@
    "doubaoseed18": "2026-12-02",
    "qwen3827b": "2026-12-04",
    "amazonergo": "2026-12-04",
-   "glm54": "2026-12-05"
+   "glm54": "2026-12-05",
+   "flint": "2026-12-09",
+   "flintq41gguf": "2026-12-09"
   }
  },
  "titles": {
