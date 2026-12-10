@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T06:46:17.559Z",
+ "generatedAt": "2026-12-10T06:46:32.974Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4040,7 +4040,7 @@
     "output": 0.5,
     "blended": 0.2375,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144"
+    "modelsDevId": "thinkingmachines/Inkling-2-Mini"
    },
    "scores": {
     "frontiermath-t4": {
@@ -4145,11 +4145,11 @@
    "open": true,
    "eci": 150.72,
    "price": {
-    "input": 0.58,
-    "output": 1.44,
-    "blended": 0.795,
+    "input": 0.3,
+    "output": 1.2,
+    "blended": 0.525,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144"
+    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4"
    },
    "scores": {
     "frontiermath-t4": {
@@ -15433,6 +15433,129 @@
       "mystery": {
        "v": 58,
        "se": 4.96,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 73,
+   "day": "2026-12-24",
+   "a": "claudefable51",
+   "b": "gpt62astra",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "claudefable51",
+     "name": "Claude Fable 5.1",
+     "org": "Anthropic",
+     "released": "2026-09-01",
+     "open": false,
+     "eci": 166.71,
+     "price": {
+      "input": 10,
+      "output": 50,
+      "blended": 20,
+      "provider": "anthropic",
+      "modelsDevId": "claude-fable-5-1"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 93.3,
+       "se": 3.92,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fj3QzF2QVnNghvyFneqEuiu.eval"
+      },
+      "weirdml": {
+       "v": 26,
+       "se": 0.7,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 87.8,
+       "se": 5.17,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 90.2,
+       "se": 1.77,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmRAASXsUuoJmc2oR5G89zR.eval"
+      },
+      "simpleqa": {
+       "v": 70.8,
+       "se": 1.44,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FExyL3GN8s34tizrXV3VmS3.eval"
+      },
+      "mystery": {
+       "v": 58,
+       "se": 4.96,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "gpt62astra",
+     "name": "GPT-6.2 Astra",
+     "org": "OpenAI",
+     "released": "2026-11-17",
+     "open": false,
+     "eci": 171.38,
+     "price": {
+      "input": 8,
+      "output": 40,
+      "blended": 16,
+      "provider": "openai",
+      "modelsDevId": "gpt-6.2-astra"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 67.8,
+       "se": 11.67,
+       "setting": "max"
+      },
+      "frontiermath-t4": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 92.6,
+       "se": 1.55,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 96.8,
+       "se": 1.23,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 78.5,
+       "se": 1.3,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 95,
+       "se": 2.19,
        "setting": "max"
       }
      }
