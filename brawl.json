@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:43:22.290Z",
+ "generatedAt": "2026-12-13T06:43:14.745Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4283,7 +4283,7 @@
     "output": 1.44,
     "blended": 0.795,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144"
+    "modelsDevId": "thinkingmachines/Inkling-Small"
    },
    "scores": {
     "frontiermath-t4": {
@@ -6447,152 +6447,6 @@
   }
  ],
  "daily": [
-  {
-   "no": 1,
-   "day": "2026-10-13",
-   "a": "claudefable5",
-   "b": "gpt56sol",
-   "rounds": [
-    "coding",
-    "math",
-    "science",
-    "facts",
-    "puzzles"
-   ],
-   "featured": false,
-   "fighters": [
-    {
-     "id": "claudefable5",
-     "name": "Claude Fable 5",
-     "org": "Anthropic",
-     "released": "2026-06-09",
-     "open": false,
-     "eci": 162.06,
-     "price": {
-      "input": 10,
-      "output": 50,
-      "blended": 20,
-      "provider": "anthropic",
-      "modelsDevId": "claude-fable-5"
-     },
-     "scores": {
-      "deepswe": {
-       "v": 69.9,
-       "se": 1.66,
-       "setting": "xhigh"
-      },
-      "mirrorcode": {
-       "v": 63.9,
-       "se": 10.4,
-       "setting": "high"
-      },
-      "weirdml": {
-       "v": 15.5,
-       "se": 1.05,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 90.2,
-       "se": 4.6,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FReDAtJGGfRtrEGGWf4Zbsd.eval"
-      },
-      "frontiermath": {
-       "v": 87,
-       "se": 1.99,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FE28uZiJvrPgKtawbJpoZQ8.eval"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "high",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhwrnvtEbDAocFtjcsHqsQh.eval"
-      },
-      "gpqa": {
-       "v": 85.9,
-       "se": 2.48,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS5pm7ctk9zgPfbyHrbD9AV.eval"
-      },
-      "simpleqa": {
-       "v": 70.7,
-       "se": 1.44,
-       "setting": "xhigh"
-      },
-      "mystery": {
-       "v": 52,
-       "se": 5.02,
-       "setting": "max"
-      }
-     }
-    },
-    {
-     "id": "gpt56sol",
-     "name": "GPT-5.6 Sol",
-     "org": "OpenAI",
-     "released": "2026-07-09",
-     "open": false,
-     "eci": 161.66,
-     "price": {
-      "input": 4,
-      "output": 20,
-      "blended": 8,
-      "provider": "openai",
-      "modelsDevId": "gpt-5.6-sol"
-     },
-     "scores": {
-      "deepswe": {
-       "v": 72.7,
-       "se": 1.44,
-       "setting": "max"
-      },
-      "mirrorcode": {
-       "v": 20,
-       "se": 9.23,
-       "setting": "high"
-      },
-      "weirdml": {
-       "v": 15,
-       "se": 0.72,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 82.9,
-       "se": 5.95,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQJ5rJMVypB4PMxPcBGftc8.eval"
-      },
-      "frontiermath": {
-       "v": 89.1,
-       "se": 1.85,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVBpT2WWYKBZtUxG9Z3svGh.eval"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 93.5,
-       "se": 1.57,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 69.7,
-       "se": 1.45,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 58,
-       "se": 4.96,
-       "setting": "max"
-      }
-     }
-    }
-   ]
-  },
   {
    "no": 2,
    "day": "2026-10-14",
@@ -15871,6 +15725,120 @@
       "mystery": {
        "v": 30,
        "se": 4.61,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 76,
+   "day": "2026-12-27",
+   "a": "museember11",
+   "b": "claudefable52",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": true,
+   "fighters": [
+    {
+     "id": "museember11",
+     "name": "Muse Ember 1.1",
+     "org": "Meta AI",
+     "released": "2026-12-08",
+     "open": false,
+     "eci": 160.3,
+     "price": null,
+     "scores": {
+      "frontiermath-t4": {
+       "v": 65.9,
+       "se": 7.5,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 80,
+       "se": 2.37,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 99.7,
+       "se": 0.28,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 92.3,
+       "se": 1.61,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 29.6,
+       "se": 1.44,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 33,
+       "se": 4.73,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "claudefable52",
+     "name": "Claude Fable 5.2",
+     "org": "Anthropic",
+     "released": "2026-11-09",
+     "open": false,
+     "eci": 172.35,
+     "price": {
+      "input": 8,
+      "output": 40,
+      "blended": 16,
+      "provider": "anthropic",
+      "modelsDevId": "claude-fable-5-2"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 98.9,
+       "se": 1.11,
+       "setting": "max"
+      },
+      "weirdml": {
+       "v": 43.1,
+       "se": 0.69,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 95.1,
+       "se": 1.28,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 99.7,
+       "se": 0.28,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 96,
+       "se": 1.31,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 94,
+       "se": 0.75,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 90,
+       "se": 3.02,
        "setting": "max"
       }
      }
