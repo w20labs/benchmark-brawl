@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:43:14.745Z",
+ "generatedAt": "2026-12-14T06:58:33.461Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4279,11 +4279,11 @@
    "open": true,
    "eci": 150.78,
    "price": {
-    "input": 0.58,
-    "output": 1.44,
-    "blended": 0.795,
+    "input": 0.3,
+    "output": 1.2,
+    "blended": 0.525,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small"
+    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4"
    },
    "scores": {
     "frontiermath-t4": {
@@ -6447,110 +6447,6 @@
   }
  ],
  "daily": [
-  {
-   "no": 2,
-   "day": "2026-10-14",
-   "a": "musespark13",
-   "b": "gpt6luna",
-   "rounds": [
-    "coding",
-    "math",
-    "science",
-    "facts",
-    "puzzles"
-   ],
-   "featured": false,
-   "fighters": [
-    {
-     "id": "musespark13",
-     "name": "Muse Spark 1.3",
-     "org": "Meta AI",
-     "released": "2026-09-02",
-     "open": false,
-     "eci": 156.75,
-     "price": null,
-     "scores": {
-      "weirdml": {
-       "v": 6.9,
-       "se": 0.71,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 46.3,
-       "se": 7.88,
-       "setting": "max"
-      },
-      "frontiermath": {
-       "v": 74.4,
-       "se": 2.59,
-       "setting": "xhigh"
-      },
-      "aime": {
-       "v": 99.2,
-       "se": 0.62,
-       "setting": "xhigh"
-      },
-      "mystery": {
-       "v": 25,
-       "se": 4.46,
-       "setting": "max"
-      }
-     }
-    },
-    {
-     "id": "gpt6luna",
-     "name": "GPT-6 Luna",
-     "org": "OpenAI",
-     "released": "2026-09-22",
-     "open": false,
-     "eci": 156.28,
-     "price": {
-      "input": 0.1,
-      "output": 0.5,
-      "blended": 0.2,
-      "provider": "openai",
-      "modelsDevId": "gpt-6-luna"
-     },
-     "scores": {
-      "weirdml": {
-       "v": 7.9,
-       "se": 0.52,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 56.1,
-       "se": 7.85,
-       "setting": "max"
-      },
-      "frontiermath": {
-       "v": 78.9,
-       "se": 2.42,
-       "setting": "max"
-      },
-      "aime": {
-       "v": 98.9,
-       "se": 0.67,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 90.5,
-       "se": 1.85,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 41.4,
-       "se": 1.56,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 7,
-       "se": 2.56,
-       "setting": "max"
-      }
-     }
-    }
-   ]
-  },
   {
    "no": 3,
    "day": "2026-10-15",
@@ -15839,6 +15735,124 @@
       "mystery": {
        "v": 90,
        "se": 3.02,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 77,
+   "day": "2026-12-28",
+   "a": "museember11",
+   "b": "kimik31pro",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "museember11",
+     "name": "Muse Ember 1.1",
+     "org": "Meta AI",
+     "released": "2026-12-08",
+     "open": false,
+     "eci": 160.3,
+     "price": null,
+     "scores": {
+      "frontiermath-t4": {
+       "v": 65.9,
+       "se": 7.5,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 80,
+       "se": 2.37,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 99.7,
+       "se": 0.28,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 92.3,
+       "se": 1.61,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 29.6,
+       "se": 1.44,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 33,
+       "se": 4.73,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "kimik31pro",
+     "name": "Kimi K3.1 Pro",
+     "org": "Moonshot",
+     "released": "2026-10-23",
+     "open": true,
+     "eci": 160.93,
+     "price": {
+      "input": 2,
+      "output": 10,
+      "blended": 4,
+      "provider": "moonshotai",
+      "modelsDevId": "kimi-k3.1-pro"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 43.3,
+       "se": 10.39,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS2mVtBattZSe5WZPkXNicA.eval"
+      },
+      "weirdml": {
+       "v": 9.9,
+       "se": 0.74,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 65.9,
+       "se": 7.5,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 78.2,
+       "se": 2.45,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8Qe2qf4Eg77PMfp2Eh7V6K.eval"
+      },
+      "gpqa": {
+       "v": 94.2,
+       "se": 1.44,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2bhYPjF6VRWc5CeERGq8g5.eval"
+      },
+      "simpleqa": {
+       "v": 62.2,
+       "se": 1.53,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHumfsXVh5BZWuTo6Z8Gqnf.eval"
+      },
+      "mystery": {
+       "v": 42,
+       "se": 4.96,
        "setting": "max"
       }
      }
