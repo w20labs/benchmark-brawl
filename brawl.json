@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T06:36:53.061Z",
+ "generatedAt": "2026-12-18T06:38:22.440Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -1569,17 +1569,20 @@
     "aime": {
      "v": 100,
      "se": 0,
-     "setting": "high"
+     "setting": "high",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRYgAkNQUPTJdSUwmUJuqKj.eval"
     },
     "gpqa": {
      "v": 91.3,
      "se": 1.73,
-     "setting": "high"
+     "setting": "high",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTV5h6e6k4dFoqjD5Rs3NE3.eval"
     },
     "simpleqa": {
      "v": 61.3,
      "se": 1.54,
-     "setting": "high"
+     "setting": "high",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiXaqvA7XHDizQV2i75TYwC.eval"
     },
     "mystery": {
      "v": 38,
@@ -1589,7 +1592,8 @@
     "chess": {
      "v": 48,
      "se": 5.02,
-     "setting": "high"
+     "setting": "high",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVFUJ8WPtd8CHq2VdGXbBYU.eval"
     }
    }
   },
@@ -3995,64 +3999,6 @@
    }
   },
   {
-   "id": "gemini3flash",
-   "name": "Gemini 3 Flash",
-   "org": "Google DeepMind",
-   "released": "2025-12-17",
-   "open": false,
-   "eci": 152.29,
-   "price": null,
-   "scores": {
-    "swebench": {
-     "v": 75.4,
-     "se": 1.96,
-     "setting": "default",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjxoyMNmTnYirjLJN6wRNmG.eval"
-    },
-    "frontiermath-t4": {
-     "v": 17.1,
-     "se": 5.95,
-     "setting": "default",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZczEhu69FQ9Cnns8NT6ew4.eval"
-    },
-    "frontiermath": {
-     "v": 51.2,
-     "se": 2.97,
-     "setting": "default",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEtgrDq6ei6kZe8K7QbXUe3.eval"
-    },
-    "aime": {
-     "v": 95.6,
-     "se": 3.11,
-     "setting": "high",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fa4uE6KgMhGSUjcnemRnbkA.eval"
-    },
-    "gpqa": {
-     "v": 89.4,
-     "se": 2.19,
-     "setting": "high",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgVdraDT3pXmaExP9VbqME4.eval"
-    },
-    "simpleqa": {
-     "v": 66.8,
-     "se": 1.49,
-     "setting": "high",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7cc6cDCXjsPjtKt36bbeMR.eval"
-    },
-    "mystery": {
-     "v": 26,
-     "se": 4.41,
-     "setting": "low"
-    },
-    "chess": {
-     "v": 40,
-     "se": 4.92,
-     "setting": "high",
-     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUUNZJtgib9XbCjLEdhtGaT.eval"
-    }
-   }
-  },
-  {
    "id": "grok420",
    "name": "Grok 4.20",
    "org": "xAI",
@@ -4180,7 +4126,7 @@
     "output": 0.5,
     "blended": 0.2375,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144:serving"
+    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144"
    },
    "scores": {
     "frontiermath-t4": {
@@ -4264,7 +4210,7 @@
    "name": "Qwen4-35B-A3B",
    "org": "Alibaba",
    "released": "2026-12-04",
-   "open": false,
+   "open": true,
    "eci": 151.21,
    "price": {
     "input": 0.06,
@@ -4385,7 +4331,7 @@
     "output": 1.44,
     "blended": 0.795,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144"
+    "modelsDevId": "thinkingmachines/Inkling-Small"
    },
    "scores": {
     "frontiermath-t4": {
@@ -6562,128 +6508,6 @@
   }
  ],
  "daily": [
-  {
-   "no": 6,
-   "day": "2026-10-18",
-   "a": "deepseekv41flash",
-   "b": "gpt56luna",
-   "rounds": [
-    "coding",
-    "math",
-    "science",
-    "facts",
-    "puzzles"
-   ],
-   "featured": false,
-   "fighters": [
-    {
-     "id": "deepseekv41flash",
-     "name": "DeepSeek V4.1 Flash",
-     "org": "DeepSeek",
-     "released": "2026-09-09",
-     "open": true,
-     "eci": 154.9,
-     "price": {
-      "input": 0.15,
-      "output": 0.6,
-      "blended": 0.2625,
-      "provider": "deepseek",
-      "modelsDevId": "deepseek-flash"
-     },
-     "scores": {
-      "weirdml": {
-       "v": 5.9,
-       "se": 0.95,
-       "setting": "high"
-      },
-      "frontiermath-t4": {
-       "v": 26.8,
-       "se": 7.01,
-       "setting": "max"
-      },
-      "frontiermath": {
-       "v": 67.4,
-       "se": 2.78,
-       "setting": "max"
-      },
-      "aime": {
-       "v": 98.3,
-       "se": 0.64,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 89.8,
-       "se": 1.73,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 43,
-       "se": 4.98,
-       "setting": "max"
-      }
-     }
-    },
-    {
-     "id": "gpt56luna",
-     "name": "GPT-5.6 Luna",
-     "org": "OpenAI",
-     "released": "2026-07-09",
-     "open": false,
-     "eci": 156.39,
-     "price": {
-      "input": 0.2,
-      "output": 1.2,
-      "blended": 0.45,
-      "provider": "openai",
-      "modelsDevId": "gpt-5.6-luna"
-     },
-     "scores": {
-      "deepswe": {
-       "v": 67.2,
-       "se": 2.04,
-       "setting": "max"
-      },
-      "weirdml": {
-       "v": 5.2,
-       "se": 0.74,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 61,
-       "se": 7.71,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNLiiJJSyA9wmg2FHENFpAq.eval"
-      },
-      "frontiermath": {
-       "v": 82.1,
-       "se": 2.27,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYLAk5J3Wd8EruVXee8bAQb.eval"
-      },
-      "aime": {
-       "v": 98.3,
-       "se": 1.17,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 91.6,
-       "se": 1.73,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 41,
-       "se": 1.56,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 21,
-       "se": 4.09,
-       "setting": "max"
-      }
-     }
-    }
-   ]
-  },
   {
    "no": 7,
    "day": "2026-10-19",
@@ -15977,6 +15801,150 @@
       "mystery": {
        "v": 95,
        "se": 2.19,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 81,
+   "day": "2027-01-01",
+   "a": "kimik31pro",
+   "b": "claudeopus5",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "kimik31pro",
+     "name": "Kimi K3.1 Pro",
+     "org": "Moonshot",
+     "released": "2026-10-23",
+     "open": true,
+     "eci": 160.9,
+     "price": {
+      "input": 2,
+      "output": 10,
+      "blended": 4,
+      "provider": "moonshotai",
+      "modelsDevId": "kimi-k3.1-pro"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 43.3,
+       "se": 10.39,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS2mVtBattZSe5WZPkXNicA.eval"
+      },
+      "weirdml": {
+       "v": 9.9,
+       "se": 0.74,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 65.9,
+       "se": 7.5,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 78.2,
+       "se": 2.45,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8Qe2qf4Eg77PMfp2Eh7V6K.eval"
+      },
+      "gpqa": {
+       "v": 94.2,
+       "se": 1.44,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2bhYPjF6VRWc5CeERGq8g5.eval"
+      },
+      "simpleqa": {
+       "v": 62.2,
+       "se": 1.53,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHumfsXVh5BZWuTo6Z8Gqnf.eval"
+      },
+      "mystery": {
+       "v": 42,
+       "se": 4.96,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "claudeopus5",
+     "name": "Claude Opus 5",
+     "org": "Anthropic",
+     "released": "2026-07-24",
+     "open": false,
+     "eci": 164.11,
+     "price": {
+      "input": 5,
+      "output": 25,
+      "blended": 10,
+      "provider": "anthropic",
+      "modelsDevId": "claude-opus-5"
+     },
+     "scores": {
+      "deepswe": {
+       "v": 73.6,
+       "se": 1.98,
+       "setting": "max"
+      },
+      "mirrorcode": {
+       "v": 87.8,
+       "se": 7.18,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmNbPPJ3qiGSKnpqRsbxeKv.eval"
+      },
+      "weirdml": {
+       "v": 19,
+       "se": 0.89,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 73.2,
+       "se": 7.01,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fji3kMn49Jcr9t4whxcpjj4.eval"
+      },
+      "frontiermath": {
+       "v": 85.6,
+       "se": 2.08,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fff7GeS7rdperjxSBZ7MHZY.eval"
+      },
+      "aime": {
+       "v": 98.9,
+       "se": 1.11,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKxvHAT9SV2dTDn7jBnTk6f.eval"
+      },
+      "gpqa": {
+       "v": 93.9,
+       "se": 1.48,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD3mtasTumfvjR4fjmnHWRy.eval"
+      },
+      "simpleqa": {
+       "v": 59.9,
+       "se": 1.55,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 59,
+       "se": 4.94,
        "setting": "max"
       }
      }
