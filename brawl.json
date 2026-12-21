@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T06:35:36.973Z",
+ "generatedAt": "2026-12-21T06:45:24.884Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4176,7 +4176,7 @@
     "output": 0.5,
     "blended": 0.2375,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144:serving"
+    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144"
    },
    "scores": {
     "frontiermath-t4": {
@@ -5472,6 +5472,95 @@
    }
   },
   {
+   "id": "museglimmer15int4",
+   "name": "Muse Glimmer 1.5 INT4",
+   "org": "Meta AI",
+   "released": "2026-12-18",
+   "open": true,
+   "eci": null,
+   "price": null,
+   "scores": {
+    "frontiermath-t4": {
+     "v": 43.9,
+     "se": 7.85,
+     "setting": "xhigh"
+    },
+    "frontiermath": {
+     "v": 68.8,
+     "se": 2.75,
+     "setting": "xhigh"
+    },
+    "aime": {
+     "v": 99.2,
+     "se": 0.62,
+     "setting": "xhigh",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAUULT6FZXdFCMxw4zJJEq5.eval"
+    },
+    "gpqa": {
+     "v": 89,
+     "se": 1.93,
+     "setting": "xhigh",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkrCgrDaTNafm2cPyhuikzK.eval"
+    },
+    "simpleqa": {
+     "v": 11.8,
+     "se": 1.02,
+     "setting": "xhigh",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAcfp6rqiBPNcHJqMkTcMhH.eval"
+    }
+   }
+  },
+  {
+   "id": "museglimmer15",
+   "name": "Muse Glimmer 1.5",
+   "org": "Meta AI",
+   "released": "2026-12-18",
+   "open": true,
+   "eci": null,
+   "price": null,
+   "scores": {
+    "frontiermath-t4": {
+     "v": 48.8,
+     "se": 7.9,
+     "setting": "xhigh"
+    },
+    "frontiermath": {
+     "v": 74.7,
+     "se": 2.58,
+     "setting": "xhigh"
+    },
+    "aime": {
+     "v": 99.4,
+     "se": 0.39,
+     "setting": "xhigh",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6QDbv9TPQvz98jbVUuq9X2.eval"
+    },
+    "gpqa": {
+     "v": 90.3,
+     "se": 1.83,
+     "setting": "xhigh",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjFe9mRSFygjR94DCwFRwDc.eval"
+    },
+    "simpleqa": {
+     "v": 12.5,
+     "se": 1.05,
+     "setting": "xhigh",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3JATBPvynGjhzw5XU9Xk8w.eval"
+    },
+    "mystery": {
+     "v": 19,
+     "se": 3.94,
+     "setting": "high"
+    },
+    "chess": {
+     "v": 35,
+     "se": 4.79,
+     "setting": "high",
+     "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkAARVXAEjnvXweRXAREWbJ.eval"
+    }
+   }
+  },
+  {
    "id": "doubaoseedevolvingnov2026",
    "name": "Doubao Seed Evolving (Nov 2026)",
    "org": "ByteDance",
@@ -6523,140 +6612,6 @@
   }
  ],
  "daily": [
-  {
-   "no": 9,
-   "day": "2026-10-21",
-   "a": "gpt55",
-   "b": "claudesonnet55",
-   "rounds": [
-    "coding",
-    "math",
-    "science",
-    "facts",
-    "puzzles"
-   ],
-   "featured": false,
-   "fighters": [
-    {
-     "id": "gpt55",
-     "name": "GPT-5.5",
-     "org": "OpenAI",
-     "released": "2026-04-23",
-     "open": false,
-     "eci": 159.1,
-     "price": {
-      "input": 5,
-      "output": 30,
-      "blended": 11.25,
-      "provider": "openai",
-      "modelsDevId": "gpt-5.5"
-     },
-     "scores": {
-      "deepswe": {
-       "v": 67,
-       "se": 3.3,
-       "setting": "xhigh"
-      },
-      "swebench": {
-       "v": 80.6,
-       "se": 1.8,
-       "setting": "xhigh",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLbhPRqUkXrs5KJ7vyT4CR7.eval"
-      },
-      "mirrorcode": {
-       "v": 10,
-       "se": 6.04,
-       "setting": "high"
-      },
-      "frontiermath-t4": {
-       "v": 72.5,
-       "se": 7.15,
-       "setting": "xhigh"
-      },
-      "frontiermath": {
-       "v": 85.3,
-       "se": 2.1,
-       "setting": "xhigh"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "xhigh",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdP6L7ViZSdcTiWxooLCTUh.eval"
-      },
-      "gpqa": {
-       "v": 94,
-       "se": 1.55,
-       "setting": "xhigh",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFUv4EUwR78nAsdGbiwiLEr.eval"
-      },
-      "simpleqa": {
-       "v": 63,
-       "se": 1.53,
-       "setting": "xhigh",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTijCafTTJUFrJ6jPGvBbgq.eval"
-      },
-      "mystery": {
-       "v": 56,
-       "se": 4.99,
-       "setting": "xhigh"
-      }
-     }
-    },
-    {
-     "id": "claudesonnet55",
-     "name": "Claude Sonnet 5.5",
-     "org": "Anthropic",
-     "released": "2026-09-28",
-     "open": false,
-     "eci": 165.03,
-     "price": {
-      "input": 2,
-      "output": 10,
-      "blended": 4,
-      "provider": "anthropic",
-      "modelsDevId": "claude-sonnet-5-5"
-     },
-     "scores": {
-      "weirdml": {
-       "v": 20,
-       "se": 0.83,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 80.5,
-       "se": 6.27,
-       "setting": "max"
-      },
-      "frontiermath": {
-       "v": 88.8,
-       "se": 1.87,
-       "setting": "max"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 95.6,
-       "se": 1.37,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 46.5,
-       "se": 1.58,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 65,
-       "se": 4.79,
-       "setting": "max"
-      }
-     }
-    }
-   ]
-  },
   {
    "no": 10,
    "day": "2026-10-22",
@@ -15946,6 +15901,143 @@
      }
     }
    ]
+  },
+  {
+   "no": 84,
+   "day": "2027-01-04",
+   "a": "gpt61terra",
+   "b": "gemini4argon",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "gpt61terra",
+     "name": "GPT-6.1 Terra",
+     "org": "OpenAI",
+     "released": "2026-10-26",
+     "open": false,
+     "eci": 167.06,
+     "price": {
+      "input": 1,
+      "output": 5,
+      "blended": 2,
+      "provider": "openai",
+      "modelsDevId": "gpt-6.1-terra"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 76.7,
+       "se": 9.32,
+       "setting": "max"
+      },
+      "weirdml": {
+       "v": 28.1,
+       "se": 0.78,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 92.7,
+       "se": 4.12,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 90.9,
+       "se": 1.71,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYnwukT2gyJHGKzPNPU9hry.eval"
+      },
+      "gpqa": {
+       "v": 94.3,
+       "se": 1.49,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5Jm2Rvv9sNx7M8nodinFAp.eval"
+      },
+      "simpleqa": {
+       "v": 57.3,
+       "se": 1.56,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBixeio8A6SejZtUzFXFSXK.eval"
+      },
+      "mystery": {
+       "v": 74,
+       "se": 4.41,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "gemini4argon",
+     "name": "Gemini 4 Argon",
+     "org": "Google DeepMind",
+     "released": "2026-10-13",
+     "open": false,
+     "eci": 166.47,
+     "price": {
+      "input": 4,
+      "output": 20,
+      "blended": 8,
+      "provider": "google",
+      "modelsDevId": "gemini-4-argon"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 58.9,
+       "se": 11.71,
+       "setting": "high",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fh7xMzFUTMGSGqUSKUpxkUW.eval"
+      },
+      "weirdml": {
+       "v": 20.3,
+       "se": 0.8,
+       "setting": "high"
+      },
+      "frontiermath-t4": {
+       "v": 78,
+       "se": 6.54,
+       "setting": "high"
+      },
+      "frontiermath": {
+       "v": 86,
+       "se": 2.06,
+       "setting": "high"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "high",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F43f36RTDoJGxXWQDVvTLJj.eval"
+      },
+      "gpqa": {
+       "v": 96.4,
+       "se": 1.19,
+       "setting": "high",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQEouTvczNsxgkR4i7i8wBF.eval"
+      },
+      "simpleqa": {
+       "v": 76,
+       "se": 1.35,
+       "setting": "high",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fiq4Y9tXpiyLP25yotySxJW.eval"
+      },
+      "mystery": {
+       "v": 64,
+       "se": 4.82,
+       "setting": "high"
+      }
+     }
+    }
+   ]
   }
  ],
  "arrivals": {
@@ -16060,7 +16152,9 @@
    "tencenthy4": "2026-12-12",
    "gpt63astra": "2026-12-15",
    "gemma431bitqat": "2026-12-17",
-   "mistral5flashpreview": "2026-12-19"
+   "mistral5flashpreview": "2026-12-19",
+   "museglimmer15int4": "2026-12-21",
+   "museglimmer15": "2026-12-21"
   }
  },
  "titles": {
