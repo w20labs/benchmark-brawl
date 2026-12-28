@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T06:37:09.776Z",
+ "generatedAt": "2026-12-28T06:47:32.310Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4719,7 +4719,7 @@
     "output": 1.44,
     "blended": 0.795,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small"
+    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144"
    },
    "scores": {
     "frontiermath-t4": {
@@ -6820,136 +6820,6 @@
   }
  ],
  "daily": [
-  {
-   "no": 16,
-   "day": "2026-10-28",
-   "a": "gpt6astra",
-   "b": "claudesonnet55",
-   "rounds": [
-    "coding",
-    "math",
-    "science",
-    "facts",
-    "puzzles"
-   ],
-   "featured": false,
-   "fighters": [
-    {
-     "id": "gpt6astra",
-     "name": "GPT-6 Astra",
-     "org": "OpenAI",
-     "released": "2026-09-03",
-     "open": false,
-     "eci": 166.45,
-     "price": {
-      "input": 10,
-      "output": 50,
-      "blended": 20,
-      "provider": "openai",
-      "modelsDevId": "gpt-6-astra"
-     },
-     "scores": {
-      "deepswe": {
-       "v": 74.1,
-       "se": 1.46,
-       "setting": "xhigh"
-      },
-      "mirrorcode": {
-       "v": 46.7,
-       "se": 11.86,
-       "setting": "high"
-      },
-      "weirdml": {
-       "v": 42.2,
-       "se": 1.01,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 97.6,
-       "se": 2.4,
-       "setting": "high"
-      },
-      "frontiermath": {
-       "v": 93.7,
-       "se": 1.44,
-       "setting": "max"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 95.8,
-       "se": 1.37,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 75.6,
-       "se": 1.36,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 84,
-       "se": 3.68,
-       "setting": "max"
-      }
-     }
-    },
-    {
-     "id": "claudesonnet55",
-     "name": "Claude Sonnet 5.5",
-     "org": "Anthropic",
-     "released": "2026-09-28",
-     "open": false,
-     "eci": 165.03,
-     "price": {
-      "input": 2,
-      "output": 10,
-      "blended": 4,
-      "provider": "anthropic",
-      "modelsDevId": "claude-sonnet-5-5"
-     },
-     "scores": {
-      "weirdml": {
-       "v": 19.9,
-       "se": 0.82,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 80.5,
-       "se": 6.27,
-       "setting": "max"
-      },
-      "frontiermath": {
-       "v": 88.8,
-       "se": 1.87,
-       "setting": "max"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 95.6,
-       "se": 1.37,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 46.5,
-       "se": 1.58,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 65,
-       "se": 4.79,
-       "setting": "max"
-      }
-     }
-    }
-   ]
-  },
   {
    "no": 17,
    "day": "2026-10-29",
@@ -16236,6 +16106,102 @@
       "mystery": {
        "v": 59,
        "se": 4.94,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 91,
+   "day": "2027-01-11",
+   "a": "gptada",
+   "b": "claudeopus56",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": true,
+   "fighters": [
+    {
+     "id": "gptada",
+     "name": "GPT-Ada",
+     "org": "OpenAI",
+     "released": "2026-12-21",
+     "open": false,
+     "eci": 177.25,
+     "price": null,
+     "scores": {
+      "mirrorcode": {
+       "v": 91.1,
+       "se": 6.88,
+       "setting": "max"
+      },
+      "frontiermath-t4": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 94.4,
+       "se": 1.37,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 96.4,
+       "se": 1.3,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 78.9,
+       "se": 1.29,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "claudeopus56",
+     "name": "Claude Opus 5.6",
+     "org": "Anthropic",
+     "released": "2026-12-21",
+     "open": false,
+     "eci": 174.7,
+     "price": {
+      "input": 4,
+      "output": 20,
+      "blended": 8,
+      "provider": "anthropic",
+      "modelsDevId": "claude-opus-5-6"
+     },
+     "scores": {
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKZUmSJGtPtQWU7RQykF6at.eval"
+      },
+      "simpleqa": {
+       "v": 89.1,
+       "se": 0.99,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fd5tsuHzE7Gu3UkKXDm6C5f.eval"
+      },
+      "mystery": {
+       "v": 98,
+       "se": 1.41,
        "setting": "max"
       }
      }
