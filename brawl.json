@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:40:18.779Z",
+ "generatedAt": "2027-01-01T06:40:06.859Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -4446,13 +4446,7 @@
    "released": "2026-04-20",
    "open": true,
    "eci": 151.51,
-   "price": {
-    "input": 0.95,
-    "output": 4,
-    "blended": 1.7125,
-    "provider": "moonshotai",
-    "modelsDevId": "kimi-k2.6"
-   },
+   "price": null,
    "scores": {
     "swebench": {
      "v": 76.7,
@@ -4509,13 +4503,7 @@
    "released": "2026-06-12",
    "open": true,
    "eci": 151.02,
-   "price": {
-    "input": 0.95,
-    "output": 4,
-    "blended": 1.7125,
-    "provider": "moonshotai",
-    "modelsDevId": "kimi-k2.7-code"
-   },
+   "price": null,
    "scores": {
     "deepswe": {
      "v": 30.5,
@@ -4719,7 +4707,7 @@
     "output": 1.44,
     "blended": 0.795,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-Small:peft:262144"
+    "modelsDevId": "thinkingmachines/Inkling-Small"
    },
    "scores": {
     "frontiermath-t4": {
@@ -6820,130 +6808,6 @@
   }
  ],
  "daily": [
-  {
-   "no": 20,
-   "day": "2026-11-01",
-   "a": "deepseekv4pro0813",
-   "b": "claudeopus46",
-   "rounds": [
-    "coding",
-    "math",
-    "science",
-    "facts",
-    "puzzles"
-   ],
-   "featured": false,
-   "fighters": [
-    {
-     "id": "deepseekv4pro0813",
-     "name": "DeepSeek V4 Pro 0813",
-     "org": "DeepSeek",
-     "released": "2026-08-13",
-     "open": true,
-     "eci": 155.29,
-     "price": {
-      "input": 0.66,
-      "output": 1.98,
-      "blended": 0.99,
-      "provider": "deepseek",
-      "modelsDevId": "deepseek-v4-pro"
-     },
-     "scores": {
-      "frontiermath-t4": {
-       "v": 26.8,
-       "se": 7.01,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fa4uV8HMMBAcHXLVSmZfBgX.eval"
-      },
-      "frontiermath": {
-       "v": 64.6,
-       "se": 2.84,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fb6yWmeFgsWeEiG9Qzs3NSf.eval"
-      },
-      "aime": {
-       "v": 98.6,
-       "se": 0.99,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 91.7,
-       "se": 1.52,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 52.9,
-       "se": 1.58,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2xfFf6KZAp2gUWYhHGkFgs.eval"
-      },
-      "mystery": {
-       "v": 43,
-       "se": 4.98,
-       "setting": "max"
-      }
-     }
-    },
-    {
-     "id": "claudeopus46",
-     "name": "Claude Opus 4.6",
-     "org": "Anthropic",
-     "released": "2026-02-05",
-     "open": false,
-     "eci": 155.27,
-     "price": {
-      "input": 5,
-      "output": 25,
-      "blended": 10,
-      "provider": "anthropic",
-      "modelsDevId": "claude-opus-4-6"
-     },
-     "scores": {
-      "swebench": {
-       "v": 78.7,
-       "se": 1.86,
-       "setting": "default",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2hH2GAPUFaJR7pfVKhhicg.eval"
-      },
-      "frontiermath-t4": {
-       "v": 26.8,
-       "se": 7.01,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2hbbp8z6PhB7c2T33os9q5.eval"
-      },
-      "frontiermath": {
-       "v": 66,
-       "se": 2.81,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkgJ2d6XbKj3dZutDcBYSKU.eval"
-      },
-      "aime": {
-       "v": 94.4,
-       "se": 2.82,
-       "setting": "64K",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTUPC8VdX4jApFa4MGfNP4t.eval"
-      },
-      "gpqa": {
-       "v": 90.5,
-       "se": 1.69,
-       "setting": "32K",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDiXCMhdfhcjaCUSzYWgACy.eval"
-      },
-      "simpleqa": {
-       "v": 47,
-       "se": 1.58,
-       "setting": "max",
-       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F85fhMxLaebWtLoi6oLpTbi.eval"
-      },
-      "mystery": {
-       "v": 25,
-       "se": 4.35,
-       "setting": "max"
-      }
-     }
-    }
-   ]
-  },
   {
    "no": 21,
    "day": "2026-11-02",
@@ -16184,6 +16048,126 @@
       "mystery": {
        "v": 98,
        "se": 1.41,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 95,
+   "day": "2027-01-15",
+   "a": "gemini4carbon",
+   "b": "claudefable52",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "gemini4carbon",
+     "name": "Gemini 4 Carbon",
+     "org": "Google DeepMind",
+     "released": "2026-11-10",
+     "open": false,
+     "eci": 169.82,
+     "price": {
+      "input": 4,
+      "output": 20,
+      "blended": 8,
+      "provider": "google",
+      "modelsDevId": "gemini-4-carbon"
+     },
+     "scores": {
+      "frontiermath-t4": {
+       "v": 95.1,
+       "se": 3.41,
+       "setting": "high"
+      },
+      "frontiermath": {
+       "v": 90.5,
+       "se": 1.74,
+       "setting": "high"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "high"
+      },
+      "gpqa": {
+       "v": 96.5,
+       "se": 1.21,
+       "setting": "high"
+      },
+      "simpleqa": {
+       "v": 77.7,
+       "se": 1.32,
+       "setting": "high"
+      },
+      "mystery": {
+       "v": 73,
+       "se": 4.46,
+       "setting": "high"
+      }
+     }
+    },
+    {
+     "id": "claudefable52",
+     "name": "Claude Fable 5.2",
+     "org": "Anthropic",
+     "released": "2026-11-09",
+     "open": false,
+     "eci": 172.61,
+     "price": {
+      "input": 8,
+      "output": 40,
+      "blended": 16,
+      "provider": "anthropic",
+      "modelsDevId": "claude-fable-5-2"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 98.9,
+       "se": 1.11,
+       "setting": "max"
+      },
+      "weirdml": {
+       "v": 43.1,
+       "se": 0.69,
+       "setting": "xhigh"
+      },
+      "frontiermath-t4": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 95.1,
+       "se": 1.28,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 99.7,
+       "se": 0.28,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 96,
+       "se": 1.31,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 94,
+       "se": 0.75,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 90,
+       "se": 3.02,
        "setting": "max"
       }
      }
