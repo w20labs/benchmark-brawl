@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:40:06.859Z",
+ "generatedAt": "2027-01-02T06:36:45.287Z",
  "benchmarks": [
   {
    "id": "deepswe",
@@ -1918,6 +1918,11 @@
    "eci": 160.05,
    "price": null,
    "scores": {
+    "mirrorcode": {
+     "v": 43.3,
+     "se": 10.52,
+     "setting": "max"
+    },
     "frontiermath-t4": {
      "v": 56.1,
      "se": 7.85,
@@ -4560,7 +4565,7 @@
     "output": 0.5,
     "blended": 0.2375,
     "provider": "thinkingmachines",
-    "modelsDevId": "thinkingmachines/Inkling-2-Mini"
+    "modelsDevId": "thinkingmachines/Inkling-2-Mini:peft:262144"
    },
    "scores": {
     "frontiermath-t4": {
@@ -4765,6 +4770,11 @@
     "swebench": {
      "v": 74.2,
      "se": 1.99,
+     "setting": "default"
+    },
+    "mirrorcode": {
+     "v": 36.7,
+     "se": 11.06,
      "setting": "default"
     },
     "frontiermath": {
@@ -6808,131 +6818,6 @@
   }
  ],
  "daily": [
-  {
-   "no": 21,
-   "day": "2026-11-02",
-   "a": "gpt6astra",
-   "b": "gemini4argon",
-   "rounds": [
-    "coding",
-    "math",
-    "science",
-    "facts",
-    "puzzles"
-   ],
-   "featured": false,
-   "fighters": [
-    {
-     "id": "gpt6astra",
-     "name": "GPT-6 Astra",
-     "org": "OpenAI",
-     "released": "2026-09-03",
-     "open": false,
-     "eci": 166.41,
-     "price": {
-      "input": 10,
-      "output": 50,
-      "blended": 20,
-      "provider": "openai",
-      "modelsDevId": "gpt-6-astra"
-     },
-     "scores": {
-      "deepswe": {
-       "v": 74.1,
-       "se": 1.46,
-       "setting": "xhigh"
-      },
-      "mirrorcode": {
-       "v": 46.7,
-       "se": 11.86,
-       "setting": "high"
-      },
-      "weirdml": {
-       "v": 42.2,
-       "se": 1.01,
-       "setting": "xhigh"
-      },
-      "frontiermath-t4": {
-       "v": 97.6,
-       "se": 2.4,
-       "setting": "high"
-      },
-      "frontiermath": {
-       "v": 93.7,
-       "se": 1.44,
-       "setting": "max"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "max"
-      },
-      "gpqa": {
-       "v": 95.8,
-       "se": 1.37,
-       "setting": "max"
-      },
-      "simpleqa": {
-       "v": 75.6,
-       "se": 1.36,
-       "setting": "max"
-      },
-      "mystery": {
-       "v": 84,
-       "se": 3.68,
-       "setting": "max"
-      }
-     }
-    },
-    {
-     "id": "gemini4argon",
-     "name": "Gemini 4 Argon",
-     "org": "Google DeepMind",
-     "released": "2026-09-30",
-     "open": false,
-     "eci": 164.56,
-     "price": {
-      "input": 2,
-      "output": 10,
-      "blended": 4,
-      "provider": "google",
-      "modelsDevId": "gemini-4-argon"
-     },
-     "scores": {
-      "frontiermath-t4": {
-       "v": 78,
-       "se": 6.54,
-       "setting": "high"
-      },
-      "frontiermath": {
-       "v": 86,
-       "se": 2.06,
-       "setting": "high"
-      },
-      "aime": {
-       "v": 100,
-       "se": 0,
-       "setting": "high"
-      },
-      "gpqa": {
-       "v": 96.4,
-       "se": 1.19,
-       "setting": "high"
-      },
-      "simpleqa": {
-       "v": 76,
-       "se": 1.35,
-       "setting": "high"
-      },
-      "mystery": {
-       "v": 64,
-       "se": 4.82,
-       "setting": "high"
-      }
-     }
-    }
-   ]
-  },
   {
    "no": 22,
    "day": "2026-11-03",
@@ -16168,6 +16053,108 @@
       "mystery": {
        "v": 90,
        "se": 3.02,
+       "setting": "max"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "no": 96,
+   "day": "2027-01-16",
+   "a": "claudesonnet56",
+   "b": "gpt62astra",
+   "rounds": [
+    "coding",
+    "math",
+    "science",
+    "facts",
+    "puzzles"
+   ],
+   "featured": false,
+   "fighters": [
+    {
+     "id": "claudesonnet56",
+     "name": "Claude Sonnet 5.6",
+     "org": "Anthropic",
+     "released": "2026-12-21",
+     "open": false,
+     "eci": 169.65,
+     "price": {
+      "input": 2,
+      "output": 10,
+      "blended": 4,
+      "provider": "anthropic",
+      "modelsDevId": "claude-sonnet-5-6"
+     },
+     "scores": {
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUoa4tdieE5yabYxHo7DXGC.eval"
+      },
+      "simpleqa": {
+       "v": 72.4,
+       "se": 1.41,
+       "setting": "max",
+       "log": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPNnhoWpMf4AsU8n93S8T5X.eval"
+      },
+      "mystery": {
+       "v": 86,
+       "se": 3.49,
+       "setting": "max"
+      }
+     }
+    },
+    {
+     "id": "gpt62astra",
+     "name": "GPT-6.2 Astra",
+     "org": "OpenAI",
+     "released": "2026-11-17",
+     "open": false,
+     "eci": 171.47,
+     "price": {
+      "input": 8,
+      "output": 40,
+      "blended": 16,
+      "provider": "openai",
+      "modelsDevId": "gpt-6.2-astra"
+     },
+     "scores": {
+      "mirrorcode": {
+       "v": 67.8,
+       "se": 11.67,
+       "setting": "max"
+      },
+      "frontiermath-t4": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "frontiermath": {
+       "v": 92.6,
+       "se": 1.55,
+       "setting": "max"
+      },
+      "aime": {
+       "v": 100,
+       "se": 0,
+       "setting": "max"
+      },
+      "gpqa": {
+       "v": 96.8,
+       "se": 1.23,
+       "setting": "max"
+      },
+      "simpleqa": {
+       "v": 78.5,
+       "se": 1.3,
+       "setting": "max"
+      },
+      "mystery": {
+       "v": 95,
+       "se": 2.19,
        "setting": "max"
       }
      }
